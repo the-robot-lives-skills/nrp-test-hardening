@@ -15,7 +15,7 @@ session after any denial) applies here too.
    churn, no stray artifacts from the scratch dir.
 2. Commit with a message naming the deliverable, e.g.
    `test: add smoke + critical-path e2e tiers with budgeted CI lanes` — end with
-   `Co-Authored-By: Loom <loom@therobotlives.com>`.
+   the configured co-author trailer, if the repo requires one.
 3. Push the branch: `git push -u origin {inputs.work_branch}`.
 4. Open the PR: `gh pr create --base develop --head {inputs.work_branch}` with the body
    built from `test-hardening/{inputs.repo_name}/test-hardening-record.md` (tiers,

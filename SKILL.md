@@ -7,7 +7,7 @@ description: Executable run plan giving an app with CI but thin/no e2e a real te
 
 Takes an app from "CI runs unit tests, e2e is thin or absent" to "tiered e2e lane,
 evidence-backed, fast lane preserved" — gate by gate. The manifest (`plan.yaml`,
-`noizu.run-plan/v1`) is normative — this file orients; the runner executes from the
+`nrp.run-plan/v1`) is normative — this file orients; the runner executes from the
 manifest.
 
 ## The lane (30 seconds)

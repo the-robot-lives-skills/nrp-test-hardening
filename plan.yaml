@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-test-hardening
 title: Test Hardening (e2e lane + tiered suites)
 description: >-
